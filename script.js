@@ -109,17 +109,7 @@ function init() {
     }
 }
 
-// for (i=0; i < 2000; i++){
-//    let size = 1; 
-//   let x = Math.random()* (innerWidth - size * 2) + size;
-//   let y = Math.random()* (innerHeight - size * 2) + size;
-//    let dx = Math.random()*10
-//   let dy = Math.random()*1
-//   let color = `white`
- 
-//   arrayCuadrados.push (new Cuadrado (x,y,dx,dy,color))
 
-// }
  
 
 function animate() {
